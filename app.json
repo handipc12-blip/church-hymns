@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "ፍሬ-ሃይማኖት መዝሙር ደብተር",
+    "slug": "church-hymns",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/church-logo-icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/church-logo-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#143C34"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.frehaymanot.churchhymns"
+    },
+    "android": {
+      "package": "com.frehaymanot.churchhymns",
+      "versionCode": 2,
+      "newArchEnabled": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#143C34",
+        "foregroundImage": "./assets/church-logo-icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/church-logo-icon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "newArchEnabled": false,
+            "enableMinifyInReleaseBuilds": false
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "dfda205d-969a-4fd5-9434-9d0c3f3ad9fd"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/dfda205d-969a-4fd5-9434-9d0c3f3ad9fd",
+      "fallbackToCacheTimeout": 0
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
